@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LLQueue2", "LLQueue2\LLQueue2.csproj", "{E1DAFDF4-9987-42A1-9471-C99A7E5281BA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LLQueueTest", "LLQueueTest\LLQueueTest.csproj", "{AD83F66C-1423-4ACA-9A66-E6E357387A9A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E1DAFDF4-9987-42A1-9471-C99A7E5281BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E1DAFDF4-9987-42A1-9471-C99A7E5281BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E1DAFDF4-9987-42A1-9471-C99A7E5281BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E1DAFDF4-9987-42A1-9471-C99A7E5281BA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AD83F66C-1423-4ACA-9A66-E6E357387A9A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD83F66C-1423-4ACA-9A66-E6E357387A9A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD83F66C-1423-4ACA-9A66-E6E357387A9A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD83F66C-1423-4ACA-9A66-E6E357387A9A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
